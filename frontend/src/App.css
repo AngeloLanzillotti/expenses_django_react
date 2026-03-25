@@ -1,0 +1,26 @@
+/* Rendi l'applicazione a tutto schermo */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+/* Rendi la tabella più leggibile */
+.table td, .table th {
+  vertical-align: middle;
+}
+
+/* Effetto hover sulle card */
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
